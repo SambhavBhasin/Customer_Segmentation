@@ -11,7 +11,7 @@ Since we are merely interested in the correctly classified data points, accuracy
 ## Installation
 First, you need to clone this repository to your local machine via the following command:
 ```shell
-$ git clone https://github.com/aylinghsr/Customer_Segmentation.git
+$ git clone https://github.com/SambhavBhasin/Customer_Segmentation.git
 ```
 In case you don't have `git` installed on your computer, you can download the zip file of this repository and then, extract it.
 
